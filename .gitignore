@@ -1,0 +1,14 @@
+# Node backend
+rentigo-backend/node_modules/
+rentigo-backend/.env
+
+# Flutter app
+rentigo/build/
+rentigo/.dart_tool/
+rentigo/.pub/
+rentigo/.flutter-plugins
+rentigo/.flutter-plugins-dependencies
+
+# VS Code / OS
+.vscode/
+.DS_Store
